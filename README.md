@@ -21,7 +21,7 @@ I build responsive digital experiences and practical software solutions, bringin
 | Milestone | Focus |
 | --- | --- |
 | University | Software engineering and practical application development |
-| IITA internship | Digital registration workflows and software development |
+| IITA internship | Logbook, reporting and digital registration workflows |
 | BlageTech Labs | Frontend engineering, API integration and collaborative development |
 | Tense | Creative frontend, technology education and interface design |
 
@@ -40,7 +40,7 @@ I build responsive digital experiences and practical software solutions, bringin
 | Project | Focus |
 | --- | --- |
 | [BlockBite](https://github.com/Tense731/Blockbite) | Blockchain-based food ordering |
-| [IITA Project](https://github.com/Tense731/IITA-Project) | Digital laptop registration and QR workflows |
+| [IITA Project](https://github.com/Tense731/IITA-Project) | Digital internship logbook and weekly reporting |
 | [Portfolio](https://github.com/Tense731/Bamise-s-Portfolio) | Personal web portfolio |
 | KoboWise | Market price intelligence — in development |
 
