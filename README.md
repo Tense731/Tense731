@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Oluwabamise Abon</h1>
 <p align="center"><strong>Software Engineer • Frontend Developer • Creative Designer</strong><br/>Nigeria 🇳🇬</p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+digital+experiences;Software+Engineering;Creative+Frontend;Always+learning" alt="Animated introduction"/></p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=Tense731&color=0e7490&style=flat-square" alt="Profile views"/> <a href="https://x.com/Tense_xml"><img src="https://img.shields.io/badge/X-Tense__xml-111827?style=flat-square&logo=x&logoColor=white" alt="X"/></a></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Tense731&color=0e7490&style=flat-square" alt="Profile views"/> <img src="https://img.shields.io/github/followers/Tense731?style=flat-square&color=2563eb" alt="Followers"/> <img src="https://img.shields.io/github/stars/Tense731?style=flat-square&color=0ea5e9" alt="GitHub stars"/> <a href="https://x.com/Tense_xml"><img src="https://img.shields.io/badge/X-Tense__xml-111827?style=flat-square&logo=x&logoColor=white" alt="X"/></a></p>
 
 ## About me
 
@@ -14,9 +14,26 @@ I build responsive digital experiences and practical software solutions, bringin
 - 🌱 Exploring AI, blockchain and creative frontend engineering.
 - 🤝 Open to collaboration and professional opportunities.
 
+<p align="center"><img src="assets/developer-lab.svg" width="90%" alt="Animated Tense creative developer workstation"/></p>
+
+## Engineering journey
+
+| Milestone | Focus |
+| --- | --- |
+| University | Software engineering and practical application development |
+| IITA internship | Digital registration workflows and software development |
+| BlageTech Labs | Frontend engineering, API integration and collaborative development |
+| Tense | Creative frontend, technology education and interface design |
+
 ## Languages & tools
 
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,firebase,mongodb,mysql,solidity,git,github,vscode,figma,vercel&perline=9" alt="Technology stack"/></p>
+
+## Currently building
+
+**KoboWise** — a Nigerian market price intelligence platform in development.
+
+**Tense Builds • Tense Explains • Tense Designs** — creative engineering, accessible tech education and interface design.
 
 ## Selected projects
 
@@ -27,6 +44,16 @@ I build responsive digital experiences and practical software solutions, bringin
 | [Portfolio](https://github.com/Tense731/Bamise-s-Portfolio) | Personal web portfolio |
 | KoboWise | Market price intelligence — in development |
 
+<p align="center">
+<a href="https://github.com/Tense731/Blockbite"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=Blockbite&theme=tokyonight&hide_border=true" alt="Blockbite repository card"/></a>
+<a href="https://github.com/Tense731/IITA-Project"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=IITA-Project&theme=tokyonight&hide_border=true" alt="IITA-Project repository card"/></a>
+<a href="https://github.com/Tense731/Bamise-s-Portfolio"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=Bamise-s-Portfolio&theme=tokyonight&hide_border=true" alt="Bamise-s-Portfolio repository card"/></a>
+</p>
+
+## Collaborative development
+
+Interested in open-source collaboration, frontend engineering and practical software projects. Explore my [public repositories](https://github.com/Tense731?tab=repositories) and [public activity](https://github.com/Tense731?tab=overview).
+
 ## The Tense series
 
 | Series | Focus |
@@ -36,6 +63,16 @@ I build responsive digital experiences and practical software solutions, bringin
 | **Tense Designs** | Reimagining digital experiences |
 
 ## Credentials
+
+<p align="center">
+<a href="https://www.hackerrank.com/certificates/80fe4fa70e91"><img src="https://img.shields.io/badge/HackerRank-SQL%20Basic-087F5B?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank: SQL Basic"/></a>
+<a href="https://www.hackerrank.com/certificates/51a1bc46ecae"><img src="https://img.shields.io/badge/HackerRank-JavaScript%20Basic-087F5B?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank: JavaScript Basic"/></a>
+<a href="https://www.hackerrank.com/certificates/75428683db6f"><img src="https://img.shields.io/badge/HackerRank-React%20Basic-087F5B?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank: React Basic"/></a>
+<a href="https://www.hackerrank.com/certificates/a13516bd4131"><img src="https://img.shields.io/badge/HackerRank-Software%20Engineer-087F5B?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank: Software Engineer"/></a>
+<img src="https://img.shields.io/badge/MongoDB-Overview-116149?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB: Overview"/>
+<img src="https://img.shields.io/badge/Simplilearn-GitHub%20Basics-C45A00?style=for-the-badge&logo=github&logoColor=white" alt="Simplilearn: GitHub Basics"/>
+<a href="https://www.skills.google/public_profiles/e54fe90d-385e-423f-b106-4cc35ff7ecfe/badges/30243781"><img src="https://img.shields.io/badge/Google%20Cloud-Introduction%20to%20Generative%20AI-3569CE?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud: Introduction to Generative AI"/></a>
+</p>
 
 | Issuer | Credential |
 | --- | --- |
@@ -52,6 +89,23 @@ I build responsive digital experiences and practical software solutions, bringin
 <p align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Tense731&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/> <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tense731&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/></p>
 <p align="center"><img width="90%" src="https://streak-stats.demolab.com/?user=Tense731&theme=tokyonight&hide_border=true" alt="Contribution streak"/></p>
 <p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tense731&theme=tokyo-night&hide_border=true" alt="Contribution activity"/></p>
+
+## GitHub trophies
+
+<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=Tense731&theme=tokyonight&no-frame=true&margin-w=8&column=4" alt="GitHub activity trophies"/></p>
+
+## Contribution snake
+
+<!-- GENERATED_ARTWORK: daily GitHub Actions publishes SVGs to output. -->
+<p align="center"><a href="https://github.com/Tense731/Tense731/actions/workflows/contributions.yml">Contribution artwork workflow</a> · [View generated snake](https://github.com/Tense731/Tense731/blob/output/snake-dark.svg)</p>
+
+## 3D contribution calendar
+
+<p align="center"><a href="https://github.com/Tense731/Tense731/blob/output/calendar.svg">View generated 3D calendar</a></p>
+
+## Connect
+
+<p align="center"><a href="https://github.com/Tense731"><img src="https://img.shields.io/badge/GitHub-Tense731-181717?style=for-the-badge&logo=github" alt="GitHub"/></a> <a href="https://x.com/Tense_xml"><img src="https://img.shields.io/badge/X-Tense__xml-111827?style=for-the-badge&logo=x" alt="X"/></a></p>
 
 ## Developer joke
 
