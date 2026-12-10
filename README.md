@@ -97,11 +97,13 @@ Interested in open-source collaboration, frontend engineering and practical soft
 ## Contribution snake
 
 <!-- GENERATED_ARTWORK: daily GitHub Actions publishes SVGs to output. -->
-<p align="center"><a href="https://github.com/Tense731/Tense731/actions/workflows/contributions.yml">Contribution artwork workflow</a> · [View generated snake](https://github.com/Tense731/Tense731/blob/output/snake-dark.svg)</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tense731/Tense731/output/snake-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tense731/Tense731/output/snake.svg"/><img width="100%" src="https://raw.githubusercontent.com/Tense731/Tense731/output/snake.svg" alt="Animated GitHub contribution snake"/></picture></p>
+
+<p align="center"><a href="https://github.com/Tense731/Tense731/actions/workflows/contributions.yml">Automatically refreshed daily</a></p>
 
 ## 3D contribution calendar
 
-<p align="center"><a href="https://github.com/Tense731/Tense731/blob/output/calendar.svg">View generated 3D calendar</a></p>
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Tense731/Tense731/output/calendar.svg" alt="3D GitHub contribution calendar"/></p>
 
 ## Connect
 
