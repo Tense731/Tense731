@@ -1,0 +1,43 @@
+name: Generate contribution artwork
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contributions.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Tense731
+          outputs: |
+            generated/snake.svg
+            generated/snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate 3D calendar
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: Tense731
+      - name: Prepare artwork
+        run: cp profile-3d-contrib/profile-night-rainbow.svg generated/calendar.svg
+      - name: Publish artwork
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: generated
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
