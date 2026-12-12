@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/tense-banner.svg" width="100%" alt="Tense — Build. Design. Innovate."/></p>
 
 <h1 align="center">Hi 👋, I'm Oluwabamise Abon</h1>
-<p align="center"><strong>Software Engineer • Frontend Developer • Creative Designer</strong><br/>Nigeria 🇳🇬</p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+digital+experiences;Software+Engineering;Creative+Frontend;Always+learning" alt="Animated introduction"/></p>
+<p align="center"><strong>Full-Stack Software Developer • UI/UX & Creative Designer</strong><br/>Nigeria 🇳🇬</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Full-Stack+Software+Development;Building+digital+experiences;UI%2FUX+and+Creative+Design;Always+learning" alt="Animated introduction"/></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Tense731&color=0e7490&style=flat-square" alt="Profile views"/> <img src="https://img.shields.io/github/followers/Tense731?style=flat-square&color=2563eb" alt="Followers"/> <img src="https://img.shields.io/github/stars/Tense731?style=flat-square&color=0ea5e9" alt="GitHub stars"/> <a href="https://x.com/Tense_xml"><img src="https://img.shields.io/badge/X-Tense__xml-111827?style=flat-square&logo=x&logoColor=white" alt="X"/></a></p>
 
 ## About me
@@ -37,17 +37,22 @@ I build responsive digital experiences and practical software solutions, bringin
 
 ## Selected projects
 
-| Project | Focus |
-| --- | --- |
-| [BlockBite](https://github.com/Tense731/Blockbite) | Blockchain-based food ordering |
-| [IITA Project](https://github.com/Tense731/IITA-Project) | Digital internship logbook and weekly reporting |
-| [Portfolio](https://github.com/Tense731/Bamise-s-Portfolio) | Personal web portfolio |
-| KoboWise | Market price intelligence — in development |
+| Project | Focus | Live demo |
+| --- | --- | --- |
+| [FlowPay](https://github.com/Tense731/flow-payapp) | Web3 wallet and fintech workflows | [Launch](https://flow-payapp.netlify.app/) |
+| [Northbridge Bank](https://github.com/Tense731/northbridge-bank) | Fictional digital banking simulation | [Launch](https://northbridge-bank.netlify.app/) |
+| [BlockBite](https://github.com/Tense731/block-bite) | Blockchain food ordering and escrow | [Launch](https://block-bite.netlify.app/) |
+| [IITA Project](https://github.com/Tense731/IITA-Project) | Digital internship logbook and reporting | — |
+| [GlocalCoach 2026](https://github.com/Tense731/GlocalCoach-2026) | Coaching mobile web prototype | [Launch](https://glocal-coach-2026.vercel.app/) |
+| [Scaling The Soul](https://github.com/Tense731/Scaling-The-Soul) | Interactive QR-based experience | [Launch](https://scaling-the-soul.vercel.app/) |
+| [Music Web App](https://github.com/Tense731/Music-Web-App) | Music discovery and player interfaces | [Launch](https://music-web-app-red.vercel.app/) |
+| [Personal Portfolio](https://github.com/Tense731/Bamise-s-Portfolio) | Software engineering and creative design | — |
 
 <p align="center">
-<a href="https://github.com/Tense731/Blockbite"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=Blockbite&theme=tokyonight&hide_border=true" alt="Blockbite repository card"/></a>
+<a href="https://github.com/Tense731/flow-payapp"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=flow-payapp&theme=tokyonight&hide_border=true" alt="flow-payapp repository card"/></a>
+<a href="https://github.com/Tense731/northbridge-bank"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=northbridge-bank&theme=tokyonight&hide_border=true" alt="northbridge-bank repository card"/></a>
+<a href="https://github.com/Tense731/block-bite"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=block-bite&theme=tokyonight&hide_border=true" alt="block-bite repository card"/></a>
 <a href="https://github.com/Tense731/IITA-Project"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=IITA-Project&theme=tokyonight&hide_border=true" alt="IITA-Project repository card"/></a>
-<a href="https://github.com/Tense731/Bamise-s-Portfolio"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Tense731&repo=Bamise-s-Portfolio&theme=tokyonight&hide_border=true" alt="Bamise-s-Portfolio repository card"/></a>
 </p>
 
 ## Collaborative development
