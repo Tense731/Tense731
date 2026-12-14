@@ -11,6 +11,7 @@ I build responsive digital experiences and practical software solutions, bringin
 
 - 🎓 Software Engineering graduate, KolaDaisi University.
 - 💻 Frontend Developer at BlageTech Labs.
+- 🚀 Founder of [KoboWise](https://kobowise-phi.vercel.app).
 - 🌱 Exploring AI, blockchain and creative frontend engineering.
 - 🤝 Open to collaboration and professional opportunities.
 
@@ -31,7 +32,9 @@ I build responsive digital experiences and practical software solutions, bringin
 
 ## Currently building
 
-**KoboWise** — a Nigerian market price intelligence platform in development.
+**[KoboWise](https://kobowise-phi.vercel.app)** — Founder & developer of a live Nigerian food-price intelligence and shopping-planning web app. Compare available prices, create shopping lists, plan budgets and sync account data. Built with JavaScript, Vite, Firebase and Vercel.
+
+[![Explore KoboWise](https://img.shields.io/badge/KoboWise-Live%20MVP-125B44?style=for-the-badge&logo=vercel&logoColor=white)](https://kobowise-phi.vercel.app)
 
 **Tense Builds • Tense Explains • Tense Designs** — creative engineering, accessible tech education and interface design.
 
@@ -39,6 +42,7 @@ I build responsive digital experiences and practical software solutions, bringin
 
 | Project | Focus | Live demo |
 | --- | --- | --- |
+| **KoboWise** | Food price intelligence, shopping budgets and cloud planning | [Launch](https://kobowise-phi.vercel.app) |
 | [FlowPay](https://github.com/Tense731/flow-payapp) | Web3 wallet and fintech workflows | [Launch](https://flow-payapp.netlify.app/) |
 | [Northbridge Bank](https://github.com/Tense731/northbridge-bank) | Fictional digital banking simulation | [Launch](https://northbridge-bank.netlify.app/) |
 | [BlockBite](https://github.com/Tense731/block-bite) | Blockchain food ordering and escrow | [Launch](https://block-bite.netlify.app/) |
